@@ -5,6 +5,9 @@
     "primaryLight": "#24513B",
     "primaryDark": "#B8DCC7"
   },
+  "scripts": {
+    "googleSiteVerification": "rWYPKtxFa-cN08phadUM7Sg3t9oWBXDbmut-gckpaB0"
+  },
   "seo": {
     "noindex": false
   }
